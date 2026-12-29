@@ -6,6 +6,15 @@
 Para obter o contexto arquitetural completo e consultar o *Single Source of Truth* do ecossistema, acesse o repositório centralizado de documentação:
 👉 **[unum-people-docs](https://github.com/unum-people-creative-solutions/unum-people-docs.git)**
 
+## Calculadora de reajuste de plano de saúde
+
+Página `/calculadora-reajuste-plano-de-saude`, que só abre por link direto: não está no menu, no sitemap nem na home, e leva `noindex, nofollow`. Ela compara o reajuste do plano com os índices anuais da ANS e manda o pedido para o WhatsApp do escritório. Nada é gravado: os dados vão só no texto da mensagem.
+
+- Cálculo e índices: `src/lib/reajuste/calculo.ts`. Cada índice vale de maio a abril. Para incluir o índice novo da ANS, acrescente o ano em `INDICES_ANS`, em centésimos de ponto percentual (5,11% → `511`).
+- Texto do WhatsApp e número do escritório: `src/lib/reajuste/mensagem.ts`.
+- Tela: `src/components/calculadora/`.
+- Plano e decisões: `unum-people-docs/spec/features/site-caio-eliziario/calculadora-reajuste-saude/`.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
