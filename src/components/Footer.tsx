@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import React from 'react';
 import { useLead } from '@/context/LeadContext';
+import { usePathname } from 'next/navigation';
 
 const socialLinks = [
   {
@@ -24,6 +25,8 @@ const socialLinks = [
 
 export default function Footer() {
   const { openModal } = useLead();
+  const pathname = usePathname();
+  const getHref = (id: string) => (pathname === "/" ? `#${id}` : `/#${id}`);
   const whatsappUrl = "https://wa.me/5511975335025?text=Olá,%20gostaria%20de%20solicitar%20um%20atendimento%20jurídico.";
 
   return (
@@ -58,10 +61,10 @@ export default function Footer() {
           <div className="md:col-span-2 lg:col-span-2">
             <h3 className="text-white font-medium tracking-wider uppercase text-sm mb-6">Navegação</h3>
             <nav className="flex flex-col gap-4 text-sm">
-              <Link href="#inicio" className="hover:text-secondary transition-colors">Início</Link>
-              <Link href="#areas" className="hover:text-secondary transition-colors">Áreas de Atuação</Link>
-              <Link href="#sobre" className="hover:text-secondary transition-colors">Sobre</Link>
-              <Link href="#contato" className="hover:text-secondary transition-colors">Contato</Link>
+              <Link href={getHref("inicio")} className="hover:text-secondary transition-colors">Início</Link>
+              <Link href={getHref("areas")} className="hover:text-secondary transition-colors">Áreas de Atuação</Link>
+              <Link href={getHref("sobre")} className="hover:text-secondary transition-colors">Sobre</Link>
+              <Link href={getHref("contato")} className="hover:text-secondary transition-colors">Contato</Link>
             </nav>
           </div>
 
