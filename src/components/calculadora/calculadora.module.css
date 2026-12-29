@@ -1,0 +1,395 @@
+.pagina {
+  background: #171817;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  background: radial-gradient(circle at 18% 40%, #343631 0, #0000 34%), linear-gradient(135deg, #20211f, #171817 72%);
+  display: grid;
+  grid-template-columns: 1fr minmax(440px, 540px);
+  align-items: center;
+  gap: 7vw;
+  min-height: calc(100vh - 180px);
+  padding: 54px clamp(24px, 5vw, 80px);
+}
+
+.intro {
+  max-width: 700px;
+}
+
+.eyebrow {
+  color: #e0b63e;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+}
+
+.eyebrow i {
+  background: #c99a18;
+  width: 34px;
+  height: 1px;
+}
+
+.intro h1 {
+  letter-spacing: -0.045em;
+  margin: 24px 0;
+  font-size: clamp(42px, 4.7vw, 78px);
+  line-height: 1.03;
+}
+
+.intro em {
+  color: #e3bb58;
+  font-style: normal;
+}
+
+.intro p {
+  color: #e0dfda;
+  max-width: 490px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.intro .confianca {
+  color: #cccac2;
+  border-left: 2px solid #ca9f43;
+  max-width: 410px;
+  margin-top: 26px;
+  padding-left: 14px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.cartao {
+  color: #20211e;
+  background: #fbfaf6;
+  border-radius: 18px;
+  min-width: 0;
+  padding: clamp(22px, 3vw, 40px);
+  scroll-margin-top: 108px;
+  box-shadow: 0 24px 60px #0004;
+}
+
+.progresso {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.progresso i {
+  background: #e4e1db;
+  border-radius: 8px;
+  flex: 1;
+  height: 4px;
+}
+
+.progresso .on {
+  background: #ba8c24;
+}
+
+.cartao small {
+  color: #615f58;
+  margin-top: 5px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  display: block;
+}
+
+.cartao h2 {
+  letter-spacing: -0.03em;
+  margin: 8px 0 20px;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.cartao label {
+  margin-top: 16px;
+  font-size: 15px;
+  font-weight: 700;
+  display: block;
+}
+
+.cartao input,
+.cartao select {
+  color: #191a17;
+  background: #fff;
+  border: 1px solid #b9b8b1;
+  border-radius: 9px;
+  width: 100%;
+  min-width: 0;
+  height: 49px;
+  margin-top: 7px;
+  padding: 0 12px;
+  font-size: 16px;
+  font-weight: 400;
+  display: block;
+}
+
+.cartao select {
+  appearance: none;
+  background: #fff
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpath d='M2 2L8 8L14 2' fill='none' stroke='%23222222' stroke-width='2'/%3E%3C/svg%3E")
+    right 15px center no-repeat;
+  padding-right: 40px;
+}
+
+.cartao input[type='radio'],
+.cartao input[type='checkbox'] {
+  accent-color: #846112;
+  flex: none;
+  width: 19px;
+  height: 19px;
+  margin: 2px 0;
+}
+
+.cartao .escolha,
+.cartao .check {
+  cursor: pointer;
+  align-items: flex-start;
+  gap: 12px;
+  display: flex;
+}
+
+.cartao .escolha {
+  background: #fff;
+  border: 1px solid #c8c5bc;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 15px;
+  font-size: 16px;
+}
+
+.cartao .escolha.ativa {
+  background: #fff6da;
+  border-color: #a47a22;
+}
+
+.cartao .check {
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.grid2 {
+  display: flex;
+  gap: 12px;
+}
+
+.grid2 label {
+  flex: 1;
+  min-width: 0;
+}
+
+.cartao p,
+.nota {
+  color: #53534d;
+  margin: 16px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.cta {
+  text-align: center;
+  color: #191910;
+  cursor: pointer;
+  background: #dfb449;
+  border-radius: 9px;
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  font-weight: 700;
+  display: block;
+}
+
+.cta:hover,
+.voltar:hover {
+  filter: brightness(0.94);
+}
+
+.voltar {
+  color: #73540c;
+  cursor: pointer;
+  padding-top: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  display: block;
+}
+
+.cartao .alerta {
+  color: #9e2619;
+  font-weight: 700;
+}
+
+.resumo {
+  color: #fff;
+  background: #21221e;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.resumo .tituloResumo {
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.25;
+  display: block;
+}
+
+.resumo strong {
+  color: #f1cc6a;
+  overflow-wrap: anywhere;
+  margin: 6px 0;
+  font-size: clamp(28px, 8vw, 38px);
+  display: block;
+}
+
+.resumo b {
+  color: #f1cc6a;
+  font-size: 20px;
+  display: block;
+}
+
+.resumo .mensal {
+  border-top: 1px solid #ffffff38;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  margin-top: 15px;
+  padding-top: 12px;
+  display: flex;
+}
+
+.cartao .resumo p {
+  color: #fff;
+}
+
+.resumo.ok {
+  color: #104e37;
+  background: #e2f4e9;
+  border: 1px solid #9fceb2;
+}
+
+.cartao .resumo.ok p {
+  color: #20533e;
+}
+
+.resumo.ok .mensal {
+  border-color: #9fceb2;
+}
+
+.resumo.ok b {
+  color: #104e37;
+}
+
+.linha {
+  border-bottom: 1px solid #ddd;
+  padding-top: 16px;
+}
+
+.cartao .linha p {
+  margin: 6px 0 12px;
+}
+
+.cartao summary {
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+.mensagem {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.metodo {
+  color: #d8d8d4;
+  border-top: 1px solid #40413e;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 5vw;
+  display: flex;
+}
+
+.metodo summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.metodo details p {
+  max-width: 700px;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+.metodo a {
+  color: #ecd08a;
+  text-decoration: underline;
+}
+
+/* A original tinha um terceiro item aqui (Política de Privacidade, removida - AD-043).
+   O espaço vazio do mesmo tamanho mantém o link da ANS no meio da faixa, como na original. */
+@media (width > 900px) {
+  .metodo::after {
+    content: "Política de Privacidade";
+    visibility: hidden;
+  }
+}
+
+@media (width <= 900px) {
+  .hero {
+    padding: 28px 5vw;
+    display: block;
+    min-height: auto;
+  }
+
+  .cartao,
+  .intro {
+    max-width: 560px;
+    margin: auto;
+  }
+
+  .intro {
+    margin-bottom: 24px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+  }
+
+  .intro h1 {
+    margin: 12px 0;
+    font-size: clamp(32px, 7vw, 44px);
+  }
+
+  .intro p {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .intro .confianca {
+    margin-top: 14px;
+    font-size: 14px;
+  }
+
+  .grid2 {
+    display: block;
+  }
+
+  .cartao h2 {
+    font-size: 23px;
+  }
+
+  .cartao {
+    padding: 20px;
+  }
+
+  .cartao .escolha {
+    padding: 12px;
+  }
+}
